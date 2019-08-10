@@ -5,3 +5,5 @@ Search engines have come a long way since their early prototypes, as our Interne
 
 The problem with today’s search engine arose when I went online to search a particular stuff but was not able to figure out where to start the search from. It was very confusing what keywords to type in the search box. Need for a suggestive visual interface arose at the very moment. Therefore, I thought of changing the conventional way of search engines, being “type and search”, to a more easy and interactive visual interface.
 I want to change tradition of “type and search” to “click and search”.
+
+All other search engine are taking into account "sort & look" rule, while PANEL ARC presents to you an all the more simple & intuitive "snap & discover" interface. Likewise, dissimilar to different motors, where you test for the ideal authority webpage, PANEL ARC instinctually offers the most trusted authority site all in a sole spot. Additionally, you'll observe the site to be a considerable measure more pictorial in interface than some other web crawlers in this way.
